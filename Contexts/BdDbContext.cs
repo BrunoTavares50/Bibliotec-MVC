@@ -1,5 +1,3 @@
-
-
 using Bibliotec_MVC.Models;
 using Microsoft.EntityFrameworkCore;
 

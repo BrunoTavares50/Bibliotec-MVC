@@ -1,8 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using Bibliotec_MVC.Contexts;
 using Bibliotec_MVC.Interfaces;
 using Bibliotec_MVC.Models;
 
