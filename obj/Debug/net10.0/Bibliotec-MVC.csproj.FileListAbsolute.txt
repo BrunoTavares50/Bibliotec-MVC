@@ -241,9 +241,9 @@ C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\qx99iy99
 C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\kpd8q694iw-{0}-wol04qh8e7-wol04qh8e7.gz
 C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\2c0vmib3xr-{0}-u3ll6y8do7-u3ll6y8do7.gz
 C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\7ebw3bni21-{0}-hyni1fb3hs-hyni1fb3hs.gz
-C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\l4kdeel7my-{0}-odivapex7j-odivapex7j.gz
 C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\ogx3hdivlv-{0}-aevteh6laj-aevteh6laj.gz
 C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\wdor1us4sh-{0}-6390fo1orf-6390fo1orf.gz
 C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\8zhvyjbiy3-{0}-3b58dbnupb-3b58dbnupb.gz
 C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\sd1s85z76c-{0}-u97mg2q5f6-u97mg2q5f6.gz
 C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\777telplpd-{0}-kuakd7z7eu-kuakd7z7eu.gz
+C:\Users\54166966804\Desktop\Bibliotec-MVC\obj\Debug\net10.0\compressed\l4kdeel7my-{0}-7g3hqox7t2-7g3hqox7t2.gz
