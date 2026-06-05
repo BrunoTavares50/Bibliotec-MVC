@@ -1,5 +1,6 @@
 using Bibliotec_MVC.Contexts;
 using Bibliotec_MVC.Interfaces;
+using Bibliotec_MVC.Models;
 using Bibliotec_MVC.Repositories;
 using Bibliotec_MVC.Services;
 using Microsoft.EntityFrameworkCore;
@@ -25,6 +26,8 @@ builder.Services.AddScoped<IUsuarioService, UsuarioService>();
 builder.Services.AddScoped<ILivroRepository, LivroRepository>();
 builder.Services.AddScoped<ILivroService, LivroService>();
 
+builder.Services.AddScoped<IReservaRepository, ReservaRepository>();
+builder.Services.AddScoped<IReservaService, ReservaService>();
 
 var app = builder.Build();
 
